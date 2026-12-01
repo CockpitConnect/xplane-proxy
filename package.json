@@ -26,7 +26,7 @@
         "test:ci": "jest --ci --runInBand"
     },
     "dependencies": {
-        "ws": "^8.22.1"
+        "ws": "^8.23.1"
     },
     "devDependencies": {
         "@types/jest": "^30.0.0",

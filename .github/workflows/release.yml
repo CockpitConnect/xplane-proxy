@@ -27,7 +27,7 @@ jobs:
         with:
           # Keep in step with NODE_VERSION in build-sea.mjs: the SEA blob is built by this
           # Node and injected into that one.
-          node-version: 24.15.0
+          node-version: 26.14.0
           cache: pnpm
       - name: Check the tag matches package.json
         run: |

@@ -74,7 +74,7 @@ $env:PROXY_PORT  = "9000"
 
 ## Building from source
 
-Node.js 24 or later and pnpm (via `corepack enable`) are required.
+Node.js 26 or later and pnpm (via `corepack enable`) are required.
 
 ```sh
 pnpm install

@@ -8,9 +8,9 @@
         "type": "git",
         "url": "https://github.com/cockpitconnect/xplane-proxy.git"
     },
-    "packageManager": "pnpm@11.29.0",
+    "packageManager": "pnpm@12.26.0",
     "engines": {
-        "node": ">=24"
+        "node": ">=26"
     },
     "scripts": {
         "dev": "tsx src/main.ts",
@@ -30,7 +30,7 @@
     },
     "devDependencies": {
         "@types/jest": "^30.0.0",
-        "@types/node": "^24.19.4",
+        "@types/node": "^26.6.11",
         "@types/ws": "^8.18.2",
         "esbuild": "^0.28.2",
         "eslint": "^10.16.0",

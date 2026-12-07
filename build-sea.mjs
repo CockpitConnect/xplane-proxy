@@ -10,7 +10,7 @@ import { buildSync } from 'esbuild';
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)));
 const POSTJECT = join(ROOT, 'node_modules/.bin/postject');
 
-const NODE_VERSION = '24.15.0';
+const NODE_VERSION = '26.14.0';
 const BLOB = 'bundle/sea.blob';
 
 const envArg = process.argv.find(a => a.startsWith('--env='));
@@ -117,7 +117,7 @@ buildSync({
     entryPoints: ['src/main.ts'],
     bundle: true,
     platform: 'node',
-    target: 'node24',
+    target: 'node26',
     format: 'cjs',
     outfile: 'bundle/main.cjs',
     keepNames: true,

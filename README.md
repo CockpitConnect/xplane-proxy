@@ -2,6 +2,8 @@
 
 Expose X-Plane's local-only WebSocket API on your local network so any machine can connect to it.
 
+Built and maintained by [CockpitConnect](https://cockpitconnect.com), a platform for building home cockpits with WiFi-connected ESP32 controllers and a visual flow builder. `xplane-proxy` works standalone with any client; no account needed.
+
 ## Why
 
 X-Plane 12's built-in WebSocket server (`/api/v3`) only binds to `127.0.0.1`. If your cockpit software — hardware bridges, EFBs, autopilots, logging tools — runs on a **different machine** than X-Plane, it has no way to reach the API directly.
